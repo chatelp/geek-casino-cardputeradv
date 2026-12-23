@@ -59,3 +59,4 @@ credentials.json
 service-account*.json
 .netrc
 geekcasino.sav
+platformio.local.ini

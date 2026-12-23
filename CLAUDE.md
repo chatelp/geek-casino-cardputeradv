@@ -72,7 +72,7 @@ serait introuvable sur cinq rouleaux avec la bande du 3×1.
 Toute retouche de la bande ou de la table **doit** être revalidée :
 
 ```bash
-pio test -e test-native -f test_paytable
+/Volumes/Dock_1TB/Dev-outils/platformio/penv/bin/pio test -e test-native -f test_paytable
 ```
 
 `exactLineRtp()` calcule le RTP **analytiquement** : la probabilité
@@ -185,10 +185,10 @@ test/       Tests Unity de lib/core.
 - `test-native` — tests Unity de la logique pure.
 
 ```bash
-pio run -e sim && .pio/build/sim/program          # simulateur
-pio test -e test-native                            # tests
-pio run -e cardputer-adv                           # firmware
-pio run -e cardputer-adv -t upload                 # flash
+/Volumes/Dock_1TB/Dev-outils/platformio/penv/bin/pio run -e sim && .pio/build/sim/program          # simulateur
+/Volumes/Dock_1TB/Dev-outils/platformio/penv/bin/pio test -e test-native                            # tests
+/Volumes/Dock_1TB/Dev-outils/platformio/penv/bin/pio run -e cardputer-adv                           # firmware
+/Volumes/Dock_1TB/Dev-outils/platformio/penv/bin/pio run -e cardputer-adv -t upload                 # flash
 ```
 
 ## Pièges matériels vérifiés (projet précédent, mesures réelles)
