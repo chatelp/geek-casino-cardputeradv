@@ -60,3 +60,4 @@ service-account*.json
 .netrc
 geekcasino.sav
 platformio.local.ini
+src/idf_component.yml
